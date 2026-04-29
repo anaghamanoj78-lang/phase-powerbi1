@@ -1,0 +1,15 @@
+1.STEP COUNT
+*collected by:watch
+*decision:increase time
+2.MONTHLY MOBILE RECHARGE
+*collected by:mobile shop
+*decision:recharge plan
+3.DAILY STUDY
+*collected by:self
+*decision:improve study and find mistakes
+4.ATTENDENCE RECORD
+*collected by:teacher
+*decision:secure daily attendence
+5.BANK TRANSACTION
+*collected by:bank
+*decision:finance and transaction manage
